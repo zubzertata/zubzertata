@@ -38,4 +38,3 @@ Soy Analista Programador (Duoc UC) con experiencia independiente diseñando herr
 ### Contacto
 
 * 📧 **Correo:** [claudio.riveros.dev@gmail.com](mailto:claudio.riveros.dev@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com/in/tu-usuario](https://linkedin.com/in/tu-usuario) *(reemplaza con tu enlace real)*
